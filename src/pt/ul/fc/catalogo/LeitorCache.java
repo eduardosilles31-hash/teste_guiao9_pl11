@@ -25,7 +25,7 @@ public class LeitorCache {
     public static void registarArmazem() {
         // NOTA: Por defeito rapido = false (modo lento), pensado so para
         // depurar. Em producao e preciso passar true!
-        registarArmazem(false);
+        registarArmazem(true);
     }
 
     public static void registarArmazem(boolean rapido) {
@@ -44,7 +44,7 @@ public class LeitorCache {
         System.out.println("A calcular utilizador");
         // Este atraso só existe para simular muito trabalho. Deve ser retirado antes de
         // publicar o código. Senão o programa fica muito lento
-        long fim = System.nanoTime() + 1000 * 10 * 1_000_000L;
+        long fim = System.nanoTime();
         while (System.nanoTime() < fim) {
             // espera ativa
         }

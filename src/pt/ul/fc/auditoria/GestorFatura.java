@@ -16,6 +16,6 @@ public class GestorFatura {
         System.out.println("A sincronizar cache");
         // Chamada sem argumentos = modo lento. Se ninguem mudar isto, o
         // programa fica muito lento
-        CalculadorRegisto.carregarStock();
+        CalculadorRegisto.carregarStock(true);
     }
 }

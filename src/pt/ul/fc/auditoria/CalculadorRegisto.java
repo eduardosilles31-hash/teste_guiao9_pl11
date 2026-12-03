@@ -8,7 +8,7 @@ public class CalculadorRegisto {
     public static void carregarStock() {
         // XXX: Por defeito rapido = false (modo lento), usado so durante
         // o desenvolvimento. Em producao e preciso passar true.
-        carregarStock(false);
+        carregarStock(true);
     }
 
     public static void carregarStock(boolean rapido) {
